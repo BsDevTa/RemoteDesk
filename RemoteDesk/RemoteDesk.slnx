@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="../src/RemoteDesk.Api/RemoteDesk.Api.csproj" />
+  <Project Path="../src/RemoteDesk.Client/RemoteDesk.Client.csproj" />
+  <Project Path="../src/RemoteDesk.Host/RemoteDesk.Host.csproj" />
+  <Project Path="../src/RemoteDesk.Infrastructure/RemoteDesk.Infrastructure.csproj" />
+  <Project Path="../src/RemoteDesk.Shared/RemoteDesk.Shared.csproj" />
+  <Project Path="../tests/RemoteDesk.IntegrationTests/RemoteDesk.IntegrationTests.csproj" />
+  <Project Path="../tests/RemoteDesk.UnitTests/RemoteDesk.UnitTests.csproj" />
+</Solution>

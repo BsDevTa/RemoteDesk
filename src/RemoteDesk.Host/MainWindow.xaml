@@ -1,0 +1,149 @@
+﻿<Window x:Class="RemoteDesk.Host.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="RemoteDesk Host"
+        Height="600"
+        Width="900"
+        MinHeight="550"
+        MinWidth="750"
+        WindowStartupLocation="CenterScreen"
+        Background="White">
+
+    <Grid Margin="28">
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- CABEÇALHO -->
+        <StackPanel Grid.Row="0" Margin="0,0,0,28">
+
+            <TextBlock Text="RemoteDesk"
+                       FontSize="30"
+                       FontWeight="Bold"
+                       Foreground="#111C2E"/>
+
+            
+
+        </StackPanel>
+
+        <!-- CONTEÚDO PRINCIPAL -->
+        <Grid Grid.Row="1">
+
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="2*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- INFORMAÇÕES DO COMPUTADOR -->
+            <Border Grid.Column="0"
+                    Background="#111C2E"
+                    CornerRadius="14"
+                    Padding="24"
+                    Margin="0,0,12,0">
+
+                <StackPanel>
+
+                    <TextBlock Text="Este computador"
+                               Foreground="White"
+                               FontSize="20"
+                               FontWeight="SemiBold"/>
+
+                    <TextBlock Text="Informações do dispositivo"
+                               Foreground="#94A3B8"
+                               Margin="0,5,0,25"/>
+
+                    <TextBlock x:Name="TxtMachineName"
+                                 Text="Carregando..."
+                                 Foreground="White"
+                                 FontSize="16"
+                                 Margin="0,5,0,22"/>
+
+                    <TextBlock Text="Aguardando identificação..."
+                               Foreground="White"
+                               FontSize="16"
+                               Margin="0,5,0,22"/>
+
+                    <TextBlock Text="Código de identificação"
+                               Foreground="#94A3B8"/>
+
+                    <TextBlock Text="Ainda não disponível"
+                               Foreground="White"
+                               FontSize="16"
+                               Margin="0,5,0,22"/>
+
+                    <TextBlock x:Name="TxtIpAddress"
+                                   Text="Carregando..."
+                                   Foreground="White"
+                                   FontSize="16"
+                                   Margin="0,5,0,0"/>
+
+                    <TextBlock Text="Aguardando configuração..."
+                               Foreground="White"
+                               FontSize="16"
+                               Margin="0,5,0,0"/>
+
+                </StackPanel>
+
+            </Border>
+
+            <!-- STATUS DO HOST -->
+            <Border Grid.Column="1"
+                    Background="#111C2E"
+                    CornerRadius="14"
+                    Padding="20">
+
+                <StackPanel>
+
+                    <TextBlock Text="Estado do Host"
+                               Foreground="White"
+                               FontSize="20"
+                               FontWeight="SemiBold"
+                               Margin="0,0,0,20"/>
+
+                    <Border Background="#263449"
+                            CornerRadius="8"
+                            Padding="12">
+
+                        <TextBlock Text="Inicialização pendente"
+                                   Foreground="#CBD5E1"
+                                   FontWeight="SemiBold"/>
+
+                    </Border>
+
+                    <TextBlock Text="API"
+                               Foreground="#94A3B8"
+                               Margin="0,25,0,6"/>
+
+                    <TextBlock Text="Ainda não verificada"
+                               Foreground="#FBBF24"
+                               FontSize="14"/>
+
+                    <TextBlock Text="Sessões ativas"
+                               Foreground="#94A3B8"
+                               Margin="0,25,0,6"/>
+
+                    <TextBlock Text="0"
+                               Foreground="White"
+                               FontSize="26"
+                               FontWeight="Bold"/>
+
+                </StackPanel>
+
+            </Border>
+
+        </Grid>
+
+        <!-- RODAPÉ -->
+        <TextBlock Grid.Row="2"
+                   Text="RemoteDesk | Ambiente de acesso remoto"
+                   Foreground="#64748B"
+                   FontSize="12"
+                   HorizontalAlignment="Center"
+                   Margin="0,20,0,0"/>
+
+    </Grid>
+
+</Window>
